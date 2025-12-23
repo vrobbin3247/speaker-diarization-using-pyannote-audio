@@ -2,7 +2,7 @@ from pyannote.audio import Pipeline
 import soundfile as sf
 import torch
 
-HF_TOKEN = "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"
+HF_TOKEN = "token"
 
 # Load diarization pipeline
 pipeline = Pipeline.from_pretrained(
